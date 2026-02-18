@@ -1,0 +1,18 @@
+# Menu mensa - sezioni [PRIMI] [SECONDI] [DOLCE_CAFFE]
+# Almeno 2 primi e 2 secondi
+
+[PRIMI]
+Pasta al pomodoro
+Risotto alla milanese
+Pasta al pesto
+Lasagne
+
+[SECONDI]
+Cotoletta con patate
+Pesce con verdure
+Pollo arrosto con insalata
+Parmigiana
+
+[DOLCE_CAFFE]
+Dolce e caffe
+# 4 tipi: normale, macchiato, decaffeinato, ginseng
